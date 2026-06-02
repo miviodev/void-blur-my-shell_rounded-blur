@@ -6,3 +6,4 @@ xbps-install gobject-introspection pipewire-devel startup-notification-devel gno
 ```bash
 curl https://raw.githubusercontent.com/aunetx/blur-my-shell/refs/heads/master/scripts/rounded_blur_build.sh | bash -s -- -i
 ```
+! Warning ! If you use doas, you should create a link `ln -s /bin/doas /bin/sudo` because the script does not work if you do `alias sudo='doas'`
